@@ -1,0 +1,54 @@
+{
+    "Caption": "$(L,Countries_Detail)",
+    "DesignTimeTarget": {
+        "Service": "/CapexRequests/Services/service1.service",
+        "EntitySet": "Countries",
+        "QueryOptions": ""
+    },
+    "ActionBar": {
+        "Items": []
+    },
+    "Controls": [{
+        "Sections": [{
+            "ObjectHeader": {
+                "DetailImage": "",
+                "HeadlineText": "{name}",
+                "Subhead": "{descr}",
+                "Tags": [],
+                "BodyText": "",
+                "Footnote": "",
+                "Description": "{code}",
+                "StatusText": "",
+                "StatusImage": "",
+                "SubstatusImage": "",
+                "SubstatusText": ""
+            },
+            "_Type": "Section.Type.ObjectHeader"
+        }, {
+            "KeyAndValues": [{
+                    "KeyName": "$(L,Name)",
+                    "Value": "{name}"
+                },
+                {
+                    "KeyName": "$(L,Description)",
+                    "Value": "{descr}"
+                },
+                {
+                    "KeyName": "$(L,CountryCode)",
+                    "Value": "{code}"
+                }
+            ],
+            "Layout": {
+                "NumberOfColumns": 2
+            },
+            "MaxItemCount": 1,
+            "_Name": "SectionKeyValue0",
+            "_Type": "Section.Type.KeyValue"
+        }],
+        "DataSubscriptions": [],
+        "_Type": "Control.Type.SectionedTable",
+        "_Name": "SectionedTable"
+    }],
+    "_Type": "Page",
+    "_Name": "Countries_Detail"
+}

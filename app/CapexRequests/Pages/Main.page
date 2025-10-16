@@ -1,0 +1,79 @@
+{
+    "Controls": [{
+        "FilterFeedbackBar": {
+            "ShowAllFilters": false,
+            "_Type": "Control.Type.FilterFeedbackBar"
+        },
+        "_Name": "SectionedTable0",
+        "_Type": "Control.Type.SectionedTable",
+        "Sections": [{
+            "Header": {
+                "_Name": "SectionHeader_service1",
+                "AccessoryType": "None",
+                "UseTopPadding": true,
+                "Caption": "service1"
+            },
+            "Separators": {
+                "TopSectionSeparator": false,
+                "BottomSectionSeparator": true,
+                "HeaderSeparator": true,
+                "FooterSeparator": true,
+                "ControlSeparator": true
+            },
+            "Buttons": [{
+                    "OnPress": "/CapexRequests/Actions/service1/BusinessUnits/NavToBusinessUnits_List.action",
+                    "TextAlignment": "center",
+                    "Title": "BusinessUnits"
+                },
+                {
+                    "OnPress": "/CapexRequests/Actions/service1/Capex/NavToCapex_List.action",
+                    "TextAlignment": "center",
+                    "Title": "Capex"
+                },
+                {
+                    "OnPress": "/CapexRequests/Actions/service1/CapexType/NavToCapexType_List.action",
+                    "TextAlignment": "center",
+                    "Title": "CapexType"
+                },
+                {
+                    "OnPress": "/CapexRequests/Actions/service1/Countries/NavToCountries_List.action",
+                    "TextAlignment": "center",
+                    "Title": "Countries"
+                },
+                {
+                    "OnPress": "/CapexRequests/Actions/service1/Countries_texts/NavToCountries_texts_List.action",
+                    "TextAlignment": "center",
+                    "Title": "Countries_texts"
+                },
+                {
+                    "OnPress": "/CapexRequests/Actions/service1/Currencies/NavToCurrencies_List.action",
+                    "TextAlignment": "center",
+                    "Title": "Currencies"
+                },
+                {
+                    "OnPress": "/CapexRequests/Actions/service1/Currencies_texts/NavToCurrencies_texts_List.action",
+                    "TextAlignment": "center",
+                    "Title": "Currencies_texts"
+                }
+            ],
+            "_Name": "SectionButtonTable_service1",
+            "_Type": "Section.Type.ButtonTable"
+        }]
+    }],
+    "_Name": "Main",
+    "_Type": "Page",
+    "Caption": "Main",
+    "PrefersLargeCaption": true,
+    "ActionBar": {
+        "Items": [{
+            "_Name": "ActionBarItem0",
+            "Caption": "User Menu",
+            "Icon": "sap-icon://customer",
+            "Position": "Right",
+            "IsIconCircular": false,
+            "Visible": true,
+            "OnPress": "/CapexRequests/Actions/Application/UserMenuPopover.action"
+        }],
+        "_Name": "ActionBar1"
+    }
+}

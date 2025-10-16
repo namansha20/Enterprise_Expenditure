@@ -1,0 +1,58 @@
+{
+    "Caption": "$(L,Currencies_texts_Detail)",
+    "DesignTimeTarget": {
+        "Service": "/CapexRequests/Services/service1.service",
+        "EntitySet": "Currencies_texts",
+        "QueryOptions": ""
+    },
+    "ActionBar": {
+        "Items": []
+    },
+    "Controls": [{
+        "Sections": [{
+            "ObjectHeader": {
+                "DetailImage": "",
+                "HeadlineText": "{name}",
+                "Subhead": "{locale}",
+                "Tags": [],
+                "BodyText": "",
+                "Footnote": "{code}",
+                "Description": "{descr}",
+                "StatusText": "",
+                "StatusImage": "",
+                "SubstatusImage": "",
+                "SubstatusText": ""
+            },
+            "_Type": "Section.Type.ObjectHeader"
+        }, {
+            "KeyAndValues": [{
+                    "KeyName": "$(L,LanguageCode)",
+                    "Value": "{locale}"
+                },
+                {
+                    "KeyName": "$(L,Name)",
+                    "Value": "{name}"
+                },
+                {
+                    "KeyName": "$(L,Description)",
+                    "Value": "{descr}"
+                },
+                {
+                    "KeyName": "$(L,CurrencyCode)",
+                    "Value": "{code}"
+                }
+            ],
+            "Layout": {
+                "NumberOfColumns": 2
+            },
+            "MaxItemCount": 1,
+            "_Name": "SectionKeyValue0",
+            "_Type": "Section.Type.KeyValue"
+        }],
+        "DataSubscriptions": [],
+        "_Type": "Control.Type.SectionedTable",
+        "_Name": "SectionedTable"
+    }],
+    "_Type": "Page",
+    "_Name": "Currencies_texts_Detail"
+}

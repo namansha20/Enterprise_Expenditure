@@ -1,0 +1,66 @@
+{
+    "Caption": "$(L,CapexType_Detail)",
+    "DesignTimeTarget": {
+        "Service": "/CapexRequests/Services/service1.service",
+        "EntitySet": "CapexType",
+        "QueryOptions": ""
+    },
+    "ActionBar": {
+        "Items": []
+    },
+    "Controls": [{
+        "Sections": [{
+            "ObjectHeader": {
+                "DetailImage": "",
+                "HeadlineText": "{createdAt}",
+                "Subhead": "{createdBy}",
+                "Tags": [],
+                "BodyText": "",
+                "Footnote": "{modifiedBy}",
+                "Description": "{modifiedAt}",
+                "StatusText": "{type}",
+                "StatusImage": "",
+                "SubstatusImage": "",
+                "SubstatusText": "{typedescription}"
+            },
+            "_Type": "Section.Type.ObjectHeader"
+        }, {
+            "KeyAndValues": [{
+                    "KeyName": "$(L,CreatedAt)",
+                    "Value": "{createdAt}"
+                },
+                {
+                    "KeyName": "$(L,CreatedBy)",
+                    "Value": "{createdBy}"
+                },
+                {
+                    "KeyName": "$(L,ChangedAt)",
+                    "Value": "{modifiedAt}"
+                },
+                {
+                    "KeyName": "$(L,ChangedBy)",
+                    "Value": "{modifiedBy}"
+                },
+                {
+                    "KeyName": "type",
+                    "Value": "{type}"
+                },
+                {
+                    "KeyName": "typedescription",
+                    "Value": "{typedescription}"
+                }
+            ],
+            "Layout": {
+                "NumberOfColumns": 2
+            },
+            "MaxItemCount": 1,
+            "_Name": "SectionKeyValue0",
+            "_Type": "Section.Type.KeyValue"
+        }],
+        "DataSubscriptions": [],
+        "_Type": "Control.Type.SectionedTable",
+        "_Name": "SectionedTable"
+    }],
+    "_Type": "Page",
+    "_Name": "CapexType_Detail"
+}

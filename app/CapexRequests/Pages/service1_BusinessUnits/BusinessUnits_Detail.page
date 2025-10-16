@@ -1,0 +1,66 @@
+{
+    "Caption": "$(L,BusinessUnits_Detail)",
+    "DesignTimeTarget": {
+        "Service": "/CapexRequests/Services/service1.service",
+        "EntitySet": "BusinessUnits",
+        "QueryOptions": ""
+    },
+    "ActionBar": {
+        "Items": []
+    },
+    "Controls": [{
+        "Sections": [{
+            "ObjectHeader": {
+                "DetailImage": "",
+                "HeadlineText": "{name}",
+                "Subhead": "{createdAt}",
+                "Tags": [],
+                "BodyText": "",
+                "Footnote": "{modifiedAt}",
+                "Description": "{createdBy}",
+                "StatusText": "{modifiedBy}",
+                "StatusImage": "",
+                "SubstatusImage": "",
+                "SubstatusText": "{business_unit}"
+            },
+            "_Type": "Section.Type.ObjectHeader"
+        }, {
+            "KeyAndValues": [{
+                    "KeyName": "$(L,CreatedAt)",
+                    "Value": "{createdAt}"
+                },
+                {
+                    "KeyName": "$(L,CreatedBy)",
+                    "Value": "{createdBy}"
+                },
+                {
+                    "KeyName": "$(L,ChangedAt)",
+                    "Value": "{modifiedAt}"
+                },
+                {
+                    "KeyName": "$(L,ChangedBy)",
+                    "Value": "{modifiedBy}"
+                },
+                {
+                    "KeyName": "business_unit",
+                    "Value": "{business_unit}"
+                },
+                {
+                    "KeyName": "name",
+                    "Value": "{name}"
+                }
+            ],
+            "Layout": {
+                "NumberOfColumns": 2
+            },
+            "MaxItemCount": 1,
+            "_Name": "SectionKeyValue0",
+            "_Type": "Section.Type.KeyValue"
+        }],
+        "DataSubscriptions": [],
+        "_Type": "Control.Type.SectionedTable",
+        "_Name": "SectionedTable"
+    }],
+    "_Type": "Page",
+    "_Name": "BusinessUnits_Detail"
+}

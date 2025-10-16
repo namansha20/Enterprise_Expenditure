@@ -1,0 +1,57 @@
+{
+    "Caption": "$(L,Countries_texts)",
+    "ActionBar": {
+        "Items": []
+    },
+    "Controls": [{
+        "Sections": [{
+            "Header": {
+
+                "UseTopPadding": false
+            },
+            "ObjectCell": {
+                "AccessoryType": "disclosureIndicator",
+                "Description": "{descr}",
+                "DetailImage": "",
+                "DetailImageIsCircular": false,
+                "Icons": [],
+                "OnPress": "/CapexRequests/Actions/service1/Countries_texts/NavToCountries_texts_Detail.action",
+                "StatusImage": "",
+                "Title": "{name}",
+                "Footnote": "{code}",
+                "PreserveIconStackSpacing": false,
+                "StatusText": "",
+                "Subhead": "{locale}",
+                "SubstatusText": ""
+            },
+            "EmptySection": {
+                "Caption": "No record found!"
+            },
+            "Search": {
+                "Enabled": true,
+                "Placeholder": "Item Search",
+                "BarcodeScanner": true,
+                "Delay": 500,
+                "MinimumCharacterThreshold": 3
+            },
+            "DataPaging": {
+                "ShowLoadingIndicator": true,
+                "LoadingIndicatorText": "Loading more items, please wait..."
+            },
+            "Target": {
+                "EntitySet": "Countries_texts",
+                "Service": "/CapexRequests/Services/service1.service",
+                "QueryOptions": ""
+            },
+            "_Type": "Section.Type.ObjectTable"
+        }],
+        "LoadingIndicator": {
+            "Enabled": true,
+            "Text": "Loading, please wait..."
+        },
+        "_Type": "Control.Type.SectionedTable",
+        "_Name": "SectionedTable"
+    }],
+    "_Type": "Page",
+    "_Name": "Countries_texts_List"
+}
